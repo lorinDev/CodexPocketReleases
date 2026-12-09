@@ -43,13 +43,13 @@
     },
     "lorinDev/SkiingReleases": {
       "stable": {
-        "tag": "build-20261208-122906",
-        "url": "https://github.com/lorinDev/SkiingReleases/releases/download/build-20261208-122906/Skiing.apk",
-        "sha256": "10189a3738d61bfdc9fcaf7bd4bcb2d9e0228a35fb1bd38ba12c817dd53084ca",
-        "size": 77183251,
+        "tag": "build-20261209-193837",
+        "url": "https://github.com/lorinDev/SkiingReleases/releases/download/build-20261209-193837/Skiing.apk",
+        "sha256": "74e68a4dfe2f2c10138a407c36d47aefd468f612ac34e1a509305db4e9d0ba88",
+        "size": 79003951,
         "packageName": "com.lorin.android.catdogskiing",
-        "versionCode": 195,
-        "versionName": "0.1.95"
+        "versionCode": 196,
+        "versionName": "0.1.96"
       }
     },
     "lorinDev/FlClashReleases": {
