@@ -65,13 +65,13 @@
     },
     "com.lorin.android.codexpocket": {
       "stable": {
-        "versionName": "0.11.16",
-        "versionCode": 1116,
+        "versionName": "0.11.17",
+        "versionCode": 1117,
         "packageName": "com.lorin.android.codexpocket",
-        "size": 26102013,
-        "sha256": "275dbf335ec606b9bbfe8dcfcf63f1532d817d971756e821d445b425ce98cbcc",
-        "tag": "v0.11.16",
-        "url": "https://github.com/lorinDev/CodexPocketReleases/releases/download/v0.11.16/CodexPocket.apk"
+        "size": 26130685,
+        "sha256": "cc3da0139ad88b2e96dd0059c72f00f8bb678d34f62edc3a2ca578eedaed59ef",
+        "tag": "v0.11.17",
+        "url": "https://github.com/lorinDev/CodexPocketReleases/releases/download/v0.11.17/CodexPocket.apk"
       }
     }
   }
