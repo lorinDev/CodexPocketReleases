@@ -43,13 +43,13 @@
     },
     "lorinDev/SkiingReleases": {
       "stable": {
-        "tag": "build-20261229-172429",
-        "url": "https://github.com/lorinDev/SkiingReleases/releases/download/build-20261229-172429/Skiing.apk",
-        "sha256": "81db5af47ed06ae703789adf124cd084e0a8fbcc9ce990da690c0197f0fed93e",
-        "size": 78066393,
+        "tag": "build-20261229-184411",
+        "url": "https://github.com/lorinDev/SkiingReleases/releases/download/build-20261229-184411/Skiing.apk",
+        "sha256": "6173133fe9ec453815220d100dee8853d5172bc3b50fda4b1a9465290e1efb69",
+        "size": 78071277,
         "packageName": "com.lorin.android.catdogskiing",
-        "versionCode": 199,
-        "versionName": "0.1.99"
+        "versionCode": 200,
+        "versionName": "0.2.0"
       },
       "test": {
         "tag": "hemu-play-0.2.0-20261229",
